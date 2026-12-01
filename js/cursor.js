@@ -17,7 +17,8 @@
   that element, for cases like the nav's "Mind Cloud"/"Contact" where the
   text itself recolors on hover and the dot's usual difference-blend
   would otherwise react to that in an unintended way.
-  data-cursor-solid="grab" does the same and doubles the dot's size: used
+  data-cursor-solid="grab" (or "open") does the same and doubles the dot's size: used
+  on images that open full size (open) and
   on things you can drag (the Idea papers on a case study), so the
   cursor itself says "you can pick this up".
 
@@ -137,9 +138,11 @@
       if (solidTarget !== currentSolidTarget) {
         currentSolidTarget = solidTarget;
         var solid = solidTarget ? solidTarget.getAttribute('data-cursor-solid') : '';
-        label.classList.toggle('is-solid-white', solid === 'white' || solid === 'grab');
+        // "grab" (drag me) and "open" (click to view full size) look the same
+        var big = solid === 'grab' || solid === 'open';
+        label.classList.toggle('is-solid-white', solid === 'white' || big);
         // "grab": over something you can drag, the dot also doubles in size
-        label.classList.toggle('is-grab', solid === 'grab');
+        label.classList.toggle('is-grab', big);
       }
     }
 

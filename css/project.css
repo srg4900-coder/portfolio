@@ -487,6 +487,10 @@ a.cs-client__name:focus-visible { text-decoration-color: transparent; }
   position: absolute;
   inset: 0;
 }
+/* an image with its own ratio (item.ratio): that shape on every screen,
+   never stretched to the grid's rows */
+.cs-fig.cs-fig--own { align-self: start; }
+.cs-fig.cs-fig--own .cs-fig__open { aspect-ratio: var(--own-ratio); flex: none; min-height: 0; }
 
 /* --- 03 Work groups (work.groups): one block per brand, a thin rule
    above, the brand on the left like a section title, its projects as

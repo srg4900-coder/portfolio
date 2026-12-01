@@ -193,12 +193,19 @@
   function figure(item) {
     var fig = el('figure', 'cs-fig' + (item.large ? ' cs-fig--large' : '') +
       (item.cutout ? ' cs-fig--cutout' : '') + (item.contain ? ' cs-fig--contain' : ''));
+    // ratio: this image keeps its own shape (no crop by the grid), even as
+    // a large tile; the grid's rows size around it
+    if (item.ratio) {
+      fig.classList.add('cs-fig--own');
+      fig.style.setProperty('--own-ratio', item.ratio);
+    }
     if (!item.src) {
       // the label is already printed inside the grey box
       fig.appendChild(missing(item.label, 'cs-fig__open'));
       return fig;
     }
     var open = el('button', 'cs-fig__open');
+    open.setAttribute('data-cursor-solid', 'open');   // the dot grows, solid white: click to view (js/cursor.js)
     open.type = 'button';
     open.setAttribute('data-viewer', '');
     open.setAttribute('data-src', item.src);
@@ -298,6 +305,7 @@
 
     var root = el('div', 'cs-stage');
     var frame = el('button', 'cs-stage__frame');
+    frame.setAttribute('data-cursor-solid', 'open');
     frame.type = 'button';
     var thumbs = el('div', 'cs-stage__thumbs');
     var set = el('div', 'cs-stage__set');      // hidden: the viewer's set for the current project

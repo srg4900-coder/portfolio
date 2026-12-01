@@ -29,6 +29,7 @@
                        x, y, w as fractions of the section width, z = stack order, tilt in deg.
                        Used only when every paper in the section has one.
     large: true         (03 Work only) spans wider in the grid
+    ratio: '16 / 9'     keep this image's own shape (never cropped to the grid), even when large
   01 Idea images become loose papers you can shuffle and drag: any number,
   any shape, shown whole (no crop), no caption on the page (label still
   shows in the viewer). Transparent PNG/WebP cut-outs sit straight on the
@@ -340,7 +341,8 @@ window.PROJECTS = {
       // same screen in each color) together
       ratio: '45 / 32',
       images: [
-        { src: 'assets/case-studies/mycourses/mycourses-walkthrough-poster.jpg', video: 'assets/video/mycourses-walkthrough.mp4', large: true, alt: 'Walkthrough of the MyCourses Deck: the day list of classes, the BIME 200 lab report due tonight and its work block, and Need help? Just ask.' },
+        { src: 'assets/case-studies/mycourses/mycourses-walkthrough-poster.jpg', video: 'assets/video/mycourses-walkthrough.mp4', large: true, ratio: '1920 / 1356',   /* its own shape, 6px trimmed top and bottom */
+           alt: 'Walkthrough of the MyCourses Deck: the day list of classes, the BIME 200 lab report due tonight and its work block, and Need help? Just ask.' },
         { src: 'assets/case-studies/mycourses/mycourses-deck-day.png', alt: 'MyCourses Deck, day view: Hi Mimi, your day is set, a list of classes with a BIME 200 work block added at 8pm for Lab Report 2, beside Need help? Just ask.' },
         { src: 'assets/case-studies/mycourses/mycourses-today.png', alt: 'MyCourses Today screen in red: Hi Mimi, a lab report due with a suggested work block and each course\u2019s status' },
         { src: 'assets/case-studies/mycourses/mycourses-mode-switcher.png', contain: true, label: 'Mode switcher', alt: 'Four M-shaped cards, dark, cream, blue and yellow, each with a column of dots: picking a dot switches to Academic, Organize, Prep or Social' },

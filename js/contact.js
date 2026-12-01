@@ -26,18 +26,19 @@
   var META_LINES = [
     'Product & Brand Designer. Creative Problem Solver.'
   ];
-  // One paragraph per line (text-wrap: balance evens any that wrap). The
-  // popup ends the last line with a "studio →" link (STUDIO below);
-  // popup only: the About page has its own first-person blurb (about.html).
+  // One paragraph per line (text-wrap: balance evens any that wrap), the
+  // same words and paragraphs as the About page bio (about.html BIO): keep
+  // the two matching. The popup ends the last line with a "studio →" link.
   var BIO_LINES = [
     'I always start with a feeling.',
     'I\u2019m looking for an intense team that iterates fast, sweats the details, and builds together.',
     'I think in systems, and mine are built around people. I design interfaces, products, and brands by asking where users hesitate, lean in, or leave, and why. I prototype until they feel it, not just see it.',
-    'I show my process because that\u2019s where the real thinking happens. I make things with artistry, motion, and code, and I lean on philosophy and psychology to understand the people I\u2019m designing for.'
+    'I show my process because that\u2019s where the real thinking happens. I make things with artistry, motion, and code, and I lean on philosophy and psychology to understand the people I\u2019m designing for.',
+    'Sound like your team? I\u2019d love to hear about it.'
   ];
   var STUDIO = { lead: 'Check out my ', label: 'studio', url: '/studio.html' };
-  // the paragraphs, by line number: phones space these apart
-  var BIO_GROUPS = [[0], [1], [2, 3]];
+  // the paragraphs, by line number: the same five as the About page bio
+  var BIO_GROUPS = [[0], [1], [2], [3], [4]];
 
   // shared with the About page (about.html), so the bio has one copy
   // Every email link on the site opens a Gmail compose window in a new
