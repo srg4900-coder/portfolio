@@ -180,7 +180,7 @@ window.PROJECTS = {
     awardPlain: true,
     tools: ['Figma', 'Sony A6100', 'Lightroom', 'JavaScript, AI-assisted development', 'Sewing machine'],
     // TODO(Sadie): paste the site address into url; until then the button shows greyed out
-    action: { label: 'View Site', url: '', hero: true },   // hero: true = the main image links there too (cursor reads View Site)
+    action: { label: 'View Site', url: 'https://boysclub.sadiegold.co/', hero: true },   // hero: true = the main image links there too (cursor reads View Site)
     hero: { src: 'assets/case-studies/boys-club/bc-02.jpg', bw: true, alt: 'Black and white editorial: the model on a leather sofa beside a white dog, Boy’s Club B mark overlaid' },
     idea: {
       copy: 'Sketched in a three hour train delay in Italy this spring, then built all summer, shoot included. The premise: a girl who wears the clothes taken from the men she holds close. The core image: rigid menswear worn for years until its lines loosen, cut and cloth intact, structure softened into her lines. Drop one blends 1920s athletic wear, vintage collegiate, and 60s rock and roll.',
@@ -341,7 +341,7 @@ window.PROJECTS = {
       // same screen in each color) together
       ratio: '45 / 32',
       images: [
-        { src: 'assets/case-studies/mycourses/mycourses-walkthrough-poster.jpg', video: 'assets/video/mycourses-walkthrough.mp4', large: true, ratio: '1920 / 1356',   /* its own shape, 6px trimmed top and bottom */
+        { src: 'assets/case-studies/mycourses/mycourses-walkthrough-poster.jpg', video: 'assets/video/mycourses-walkthrough.mp4', large: true, ratio: '1908 / 1356', zoom: 1.0063,   /* its own shape, 6px (in the video) trimmed off every side */
            alt: 'Walkthrough of the MyCourses Deck: the day list of classes, the BIME 200 lab report due tonight and its work block, and Need help? Just ask.' },
         { src: 'assets/case-studies/mycourses/mycourses-deck-day.png', alt: 'MyCourses Deck, day view: Hi Mimi, your day is set, a list of classes with a BIME 200 work block added at 8pm for Lab Report 2, beside Need help? Just ask.' },
         { src: 'assets/case-studies/mycourses/mycourses-today.png', alt: 'MyCourses Today screen in red: Hi Mimi, a lab report due with a suggested work block and each course\u2019s status' },

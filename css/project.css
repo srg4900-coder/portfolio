@@ -342,6 +342,7 @@ a.cs-client__name:focus-visible { text-decoration-color: transparent; }
   width: 100%;
   height: 100%;
   object-fit: cover;
+  transform: scale(var(--zoom, 1));   /* zoom: a slight push-in that trims the edges (item.zoom) */
   transition: transform var(--duration-slow) var(--ease-smooth);
 }
 
@@ -422,7 +423,7 @@ a.cs-client__name:focus-visible { text-decoration-color: transparent; }
   opacity: 1;
   transform: none;
 }
-.cs-fig__open:hover .cs-fig__media { transform: scale(1.02); }
+.cs-fig__open:hover .cs-fig__media { transform: scale(calc(var(--zoom, 1) * 1.02)); }
 
 /* the corner under the word is light (js/project.js matchContrast): dark text */
 .cs-fig.is-light-bl .cs-fig__overlay,
@@ -932,7 +933,7 @@ button.cs-pitem__head:hover,
 
 @media (prefers-reduced-motion: reduce) {
   .cs-fig__media, .cs-next__img, .cs-steps { transition: none; }
-  .cs-fig__open:hover .cs-fig__media,
+  .cs-fig__open:hover .cs-fig__media { transform: scale(var(--zoom, 1)); }
   .cs-next__card:hover .cs-next__img { transform: none; }
 }
 

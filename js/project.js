@@ -199,6 +199,8 @@
       fig.classList.add('cs-fig--own');
       fig.style.setProperty('--own-ratio', item.ratio);
     }
+    // zoom: push the image in slightly from its centre to trim its edges
+    if (item.zoom) fig.style.setProperty('--zoom', item.zoom);
     if (!item.src) {
       // the label is already printed inside the grey box
       fig.appendChild(missing(item.label, 'cs-fig__open'));
